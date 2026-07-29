@@ -88,6 +88,7 @@ public class Server {
         if (fileName.endsWith(".ico"))
             return "image/x-icon";
         return "application/octet-stream";
+        
     }
 
    private static void errorPage(OutputStream out)throws IOException{
